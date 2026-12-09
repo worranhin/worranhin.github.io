@@ -238,9 +238,9 @@
     
     <tags>
       
-      <tag>AI</tag>
-      
       <tag>工具</tag>
+      
+      <tag>AI</tag>
       
       <tag>嵌入式</tag>
       
@@ -466,7 +466,7 @@
     <link href="/2023/03/12/resize-image/"/>
     <url>/2023/03/12/resize-image/</url>
     
-    <content type="html"><![CDATA[<p>在写博客时有时因为图片太大，想要改变图片的大小，但是又不想嵌入 <em>html</em>。于是上网查了一下，很快啊，就有解决方法了。</p><span id="more"></span><p><a href="https://www.seanosier.com/2021/03/19/resize-images-in-jekyll-markdown/#:~:text=To%20resize%20an%20image%20in%20Jekyll%20Markdown%20without,Go%20in%20the%20Curly%20Braces%2C%20After%20the%20%3A">这篇文章</a>说到，只要在图片后添加 <code>&#123;:&#125;</code> 即可。示例如下：</p><div class="code-wrapper"><pre><code class="hljs arduino">![image](path/to/image.png)&#123;:width=<span class="hljs-string">&quot;50%&quot;</span>&#125;![image](path/to/image.png)&#123;:width=<span class="hljs-string">&quot;100px&quot;</span> height=<span class="hljs-string">&quot;200px&quot;</span>&#125;</code></pre></div><hr><blockquote><p>2023-04-08 更新</p></blockquote><p>Hexo 不支持这个语法，我的天哪！🥹</p>]]></content>
+    <content type="html"><![CDATA[<p>在写博客时有时因为图片太大，想要改变图片的大小，但是又不想嵌入 <em>html</em>。于是上网查了一下，很快啊，就有解决方法了。</p><span id="more"></span><p><a href="https://www.seanosier.com/2021/03/19/resize-images-in-jekyll-markdown/#:~:text=To%20resize%20an%20image%20in%20Jekyll%20Markdown%20without,Go%20in%20the%20Curly%20Braces%2C%20After%20the%20%3A">这篇文章</a>说到，只要在图片后添加 <code>{:}</code> 即可。示例如下：</p><div class="code-wrapper"><pre><code class="hljs arduino">![image](path/to/image.png)&#123;:width=<span class="hljs-string">&quot;50%&quot;</span>&#125;![image](path/to/image.png)&#123;:width=<span class="hljs-string">&quot;100px&quot;</span> height=<span class="hljs-string">&quot;200px&quot;</span>&#125;</code></pre></div><hr><blockquote><p>2023-04-08 更新</p></blockquote><p>Hexo 不支持这个语法，我的天哪！🥹</p>]]></content>
     
     
     
@@ -555,7 +555,7 @@
     <link href="/2021/11/23/jpynb-to-pdf/"/>
     <url>/2021/11/23/jpynb-to-pdf/</url>
     
-    <content type="html"><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>当我需要把 jupyter notebook 的内容导出为 pdf 格式时，非常欣喜地发现菜单里有熟悉的 pdf 。</p><p><img src="/2021/11/23/jpynb-to-pdf/menu.png" alt="菜单"></p><p>然而，下载后发现中文全都显示不出来。</p><h2 id="解决方案一"><a href="#解决方案一" class="headerlink" title="解决方案一"></a>解决方案一</h2><p>上网一搜，轻松地发现了<a href="https://www.jianshu.com/p/6b84a9631f8a">这个方法</a>。概括地说，就是先下载 LaTex 文件（如果没装 LaTex ，还要先安装 <a href="https://miktex.org/download">MiKTex</a> 工具），然后再开头<code>\documentclass[11pt]&#123;article&#125;</code> 的后面加上如下代码：</p><div class="code-wrapper"><pre><code class="hljs latex"><span class="hljs-keyword">\usepackage</span>&#123;fontspec, xunicode, xltxtra&#125;<span class="hljs-keyword">\setmainfont</span>&#123;Microsoft YaHei&#125;<span class="hljs-keyword">\usepackage</span>&#123;ctex&#125;`</code></pre></div><p>然后再渲染出 pdf 文件。麻烦吗？我也觉得。主要是每次都要改。</p><h2 id="解决方案二"><a href="#解决方案二" class="headerlink" title="解决方案二"></a>解决方案二</h2><p>我经过一番摸索，又发现了另一个较为简单的方法。在刚刚导出 pdf 的菜单里有个 Print Preview 。点一下它，会出现另一个适合打印的输出页面，这时候在浏览器的菜单中找到打印的选项，出现如下界面：</p><p><img src="/2021/11/23/jpynb-to-pdf/print.png" alt="打印界面"></p><p>在右侧选择 Microsoft Print to PDF ，就能保存pdf 文件了。</p><h2 id="对比"><a href="#对比" class="headerlink" title="对比"></a>对比</h2><p>下面是两种方案的输出效果对比。</p><p><img src="/2021/11/23/jpynb-to-pdf/solu1.png" alt="方案一效果"></p><p><img src="/2021/11/23/jpynb-to-pdf/solu2.png" alt="方案二效果"></p><p>可以看出方案一输出的结果会更好看，而方案二则是比较方便，实际应用时可以按需选择。</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>当我需要把 jupyter notebook 的内容导出为 pdf 格式时，非常欣喜地发现菜单里有熟悉的 pdf 。</p><p><img src="/2021/11/23/jpynb-to-pdf/menu.png" alt="菜单"></p><p>然而，下载后发现中文全都显示不出来。</p><h2 id="解决方案一"><a href="#解决方案一" class="headerlink" title="解决方案一"></a>解决方案一</h2><p>上网一搜，轻松地发现了<a href="https://www.jianshu.com/p/6b84a9631f8a">这个方法</a>。概括地说，就是先下载 LaTex 文件（如果没装 LaTex ，还要先安装 <a href="https://miktex.org/download">MiKTex</a> 工具），然后再开头<code>\documentclass[11pt]{article}</code> 的后面加上如下代码：</p><div class="code-wrapper"><pre><code class="hljs latex"><span class="hljs-keyword">\usepackage</span>&#123;fontspec, xunicode, xltxtra&#125;<span class="hljs-keyword">\setmainfont</span>&#123;Microsoft YaHei&#125;<span class="hljs-keyword">\usepackage</span>&#123;ctex&#125;`</code></pre></div><p>然后再渲染出 pdf 文件。麻烦吗？我也觉得。主要是每次都要改。</p><h2 id="解决方案二"><a href="#解决方案二" class="headerlink" title="解决方案二"></a>解决方案二</h2><p>我经过一番摸索，又发现了另一个较为简单的方法。在刚刚导出 pdf 的菜单里有个 Print Preview 。点一下它，会出现另一个适合打印的输出页面，这时候在浏览器的菜单中找到打印的选项，出现如下界面：</p><p><img src="/2021/11/23/jpynb-to-pdf/print.png" alt="打印界面"></p><p>在右侧选择 Microsoft Print to PDF ，就能保存pdf 文件了。</p><h2 id="对比"><a href="#对比" class="headerlink" title="对比"></a>对比</h2><p>下面是两种方案的输出效果对比。</p><p><img src="/2021/11/23/jpynb-to-pdf/solu1.png" alt="方案一效果"></p><p><img src="/2021/11/23/jpynb-to-pdf/solu2.png" alt="方案二效果"></p><p>可以看出方案一输出的结果会更好看，而方案二则是比较方便，实际应用时可以按需选择。</p>]]></content>
     
     
     
