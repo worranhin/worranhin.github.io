@@ -837,7 +837,7 @@ valine:
 # Derived from Valine, with self-hosted service and new features
 # See: https://waline.js.org/
 waline:
-  serverURL: 'https://waline-for-my-blog-delta.vercel.app/'
+  serverURL: 'https://waline-for-blog-neon-version.vercel.app/'
   path: window.location.pathname
   meta: ['nick', 'mail', 'link']
   requiredMeta: []
